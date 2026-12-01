@@ -29,4 +29,4 @@ Open `index.html` in any modern browser. To host it, enable GitHub Pages for thi
 
 ## Author
 
-YOUR NAME, YOUR COLLEGE
+HARI PRASAD, KONGU ARTS AND SCIENCE COLLEGE
